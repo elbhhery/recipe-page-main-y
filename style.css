@@ -1,0 +1,129 @@
+/* paste basic ruls */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --eggshell: hsl(30, 54%, 90%);
+  --light-gray: hsl(30, 18%, 87%);
+  --wenge-brown: hsl(30, 10%, 34%);
+  --dark-charcoal: hsl(24, 5%, 18%);
+  --Brown: hsl(14, 45%, 36%);
+  --dark-raspberry: hsl(332, 51%, 32%);
+  --Rose-white: hsl(330, 100%, 98%);
+}
+
+body {
+  font-family: "outfit", sans-serif;
+  color: var(--wenge-brown);
+  background-color: var(--eggshell);
+  line-height: 1.8;
+}
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+.main {
+  background-color: var(--White);
+  padding: 30px;
+  margin: 30px auto;
+  border-radius: 10px;
+  width: 45.5rem;
+}
+.info h1 {
+  font-family: "Young Serif", sans-serif;
+  margin: 10px 0 10px;
+  font-size: 2.4rem;
+  color: var(--dark-charcoal);
+}
+.info p {
+  margin: 1.5rem 0;
+}
+
+.sec-section {
+  background-color: var(--Rose-white);
+  list-style: inside;
+  padding: 20px;
+  border-radius: 1rem;
+}
+.th-section {
+  margin-top: 1.5rem;
+  padding-left: 5px;
+}
+h2 {
+  font-family: "Young Serif", sans-serif;
+  font-size: 2rem;
+  color: var(--dark-raspberry);
+}
+.th-section ul {
+  padding-left: 1rem;
+}
+.th-section ul li {
+  padding-left: 20px;
+}
+
+hr {
+  margin: 2rem 0 2rem;
+}
+.instruction {
+  margin-left: 1.5rem;
+  font-size: 15px;
+}
+.instruction li {
+  margin-bottom: 1rem;
+}
+.instruction li::marker {
+  color: var(--dark-raspberry);
+  font-weight: bold;
+}
+.instruction span .h4 {
+  font-weight: bold;
+}
+.fh ol {
+  padding: 2rem;
+}
+.nutrition {
+  margin-top: 1rem;
+}
+
+.nutrition div {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--light-gray);
+  color: var(--dark-raspberry);
+  font-weight: bold;
+}
+.nutrition div:last-child {
+  border-bottom: none;
+}
+/* media */
+@media (max-width: 767px) {
+  .main {
+    width: 34rem;
+  }
+}
+@media (max-width: 575px) {
+  .main {
+    width: 27rem;
+    padding: 20px;
+  }
+  .info h1 {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 460px) {
+  .main {
+    width: 19rem;
+    padding: 9px;
+  }
+  .info h1 {
+    font-size: 1.5rem;
+  }
+  .sec-section {
+    padding: 15px;
+  }
+}
